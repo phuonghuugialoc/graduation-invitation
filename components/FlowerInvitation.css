@@ -292,7 +292,7 @@
   gap: 8px 12px;
   color: var(--cyano-ice);
   font-family: Georgia, serif;
-  font-size: clamp(7.5px, 2vw, 9px);
+  font-size: clamp(10px, 2vw, 9px);
   letter-spacing: 3px;
   opacity: 0.86;
   animation: fade-down 1.4s ease both;

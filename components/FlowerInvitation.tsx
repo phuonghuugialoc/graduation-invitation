@@ -11,8 +11,7 @@ interface SpecimenSticker {
   width: number;
   height: number;
   slotClass: string;
-  figCode: string;
-  caption: string;
+  
 }
 
 const SPECIMEN_STICKERS: SpecimenSticker[] = [
@@ -23,8 +22,7 @@ const SPECIMEN_STICKERS: SpecimenSticker[] = [
     width: 180,
     height: 175,
     slotClass: "slot-shell-top",
-    figCode: "FIG. 01",
-    caption: "PECTEN MAXIMUS",
+  
   },
   {
     id: "starfish",
@@ -33,8 +31,7 @@ const SPECIMEN_STICKERS: SpecimenSticker[] = [
     width: 190,
     height: 190,
     slotClass: "slot-star-top",
-    figCode: "FIG. 02",
-    caption: "ASTEROIDEA",
+
   },
   {
     id: "jellyfish",
@@ -43,8 +40,7 @@ const SPECIMEN_STICKERS: SpecimenSticker[] = [
     width: 150,
     height: 260,
     slotClass: "slot-jelly-left",
-    figCode: "FIG. 04",
-    caption: "AURELIA AURITA",
+
   },
   {
     id: "nautilus",
@@ -53,8 +49,7 @@ const SPECIMEN_STICKERS: SpecimenSticker[] = [
     width: 155,
     height: 190,
     slotClass: "slot-nautilus-right",
-    figCode: "FIG. 05",
-    caption: "NAUTILUS POMPILIUS",
+
   },
   {
     id: "coral",
@@ -63,8 +58,6 @@ const SPECIMEN_STICKERS: SpecimenSticker[] = [
     width: 240,
     height: 230,
     slotClass: "slot-coral-bottom",
-    figCode: "FIG. 15",
-    caption: "GORGONIA FLABELLUM",
   },
   {
     id: "kelp",
@@ -73,8 +66,7 @@ const SPECIMEN_STICKERS: SpecimenSticker[] = [
     width: 210,
     height: 300,
     slotClass: "slot-kelp-bottom",
-    figCode: "FIG. 03",
-    caption: "LAMINARIA ALGAE",
+    
   },
 ];
 
@@ -92,9 +84,9 @@ function OceanWave() {
         className="ocean-sticker wave-sticker"
       />
       <div className="wave-caption" aria-hidden="true">
-        <span>FIG. 06</span>
+        <span></span>
         <span className="caption-dot" />
-        <span>PELAGIC CREST · SUN PRINT</span>
+        <span></span>
       </div>
     </div>
   );
@@ -168,10 +160,6 @@ export default function FlowerInvitation() {
                 sizes="(max-width: 640px) 100px, 210px"
                 className="ocean-sticker specimen-sticker"
               />
-              <figcaption className="specimen-label">
-                <strong>{sticker.figCode}</strong>
-                <span>{sticker.caption}</span>
-              </figcaption>
             </figure>
           ))}
         </div>
@@ -180,10 +168,8 @@ export default function FlowerInvitation() {
 
         {/* Main Composition */}
         <div className="cyano-content">
-          <div className="edition">
-            <span>HERBARIUM MARINUM</span>
-            <span className="edition-line" />
-            <span>PLATE NO. 001</span>
+          <div className="edition fs-6">
+            <span>Tui đợi ngừi tới nheeee</span>
           </div>
 
           <div className="wave-frame">
@@ -191,11 +177,11 @@ export default function FlowerInvitation() {
           </div>
 
           <div className="title-frame">
-            <span className="title-small">LET THE</span>
+            <span className="title-small">YOU`RE INVITED</span>
             <h1>
-              Ocean
+              Graduation Day 
               <br />
-              Set You Free
+               2026
             </h1>
             <span className="title-ornament">✳</span>
           </div>
@@ -205,17 +191,11 @@ export default function FlowerInvitation() {
             <span>✧</span>
             <span />
           </div>
-
-          <p className="cyano-description">A beautiful beginning awaits</p>
-
-          <p className="cyano-quote">“Collect memories, not things.”</p>
         </div>
 
         {/* Footer: tách riêng để không bao giờ chồng lên nhau trên mobile */}
         <div className="cyano-footer" aria-hidden="true">
           <div className="cover-bottom">
-            <span>SEA · SALT · SUNLIGHT</span>
-            <span>UV EXPOSURE · EST. 2026</span>
           </div>
 
           <div className="cyano-hint">
