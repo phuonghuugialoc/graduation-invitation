@@ -87,6 +87,7 @@ function OceanWave() {
         alt="Ocean wave"
         width={350}
         height={250}
+        sizes="(max-width: 380px) 185px, (max-width: 640px) 235px, 300px"
         priority
         className="ocean-sticker wave-sticker"
       />
@@ -164,6 +165,7 @@ export default function FlowerInvitation() {
                 alt={sticker.alt}
                 width={sticker.width}
                 height={sticker.height}
+                sizes="(max-width: 640px) 100px, 210px"
                 className="ocean-sticker specimen-sticker"
               />
               <figcaption className="specimen-label">
@@ -207,18 +209,20 @@ export default function FlowerInvitation() {
           <p className="cyano-description">A beautiful beginning awaits</p>
 
           <p className="cyano-quote">“Collect memories, not things.”</p>
+        </div>
 
+        {/* Footer: tách riêng để không bao giờ chồng lên nhau trên mobile */}
+        <div className="cyano-footer" aria-hidden="true">
           <div className="cover-bottom">
             <span>SEA · SALT · SUNLIGHT</span>
             <span>UV EXPOSURE · EST. 2026</span>
           </div>
-        </div>
 
-        {/* Opening Hint */}
-        <div className="cyano-hint" aria-hidden="true">
-          <span />
-          <p>TOUCH TO DISCOVER</p>
-          <span />
+          <div className="cyano-hint">
+            <span />
+            <p>TOUCH TO DISCOVER</p>
+            <span />
+          </div>
         </div>
       </section>
 
@@ -232,6 +236,7 @@ export default function FlowerInvitation() {
           alt=""
           width={220}
           height={215}
+          sizes="(max-width: 640px) 100px, 175px"
           aria-hidden="true"
           className="invitation-watermark wm-tl"
         />
@@ -240,6 +245,7 @@ export default function FlowerInvitation() {
           alt=""
           width={200}
           height={240}
+          sizes="(max-width: 640px) 100px, 170px"
           aria-hidden="true"
           className="invitation-watermark wm-br"
         />
@@ -252,10 +258,11 @@ export default function FlowerInvitation() {
             <span className="corner corner-br">✳</span>
 
             <Image
-              src="/images/invitation.png"
+              src="/images/Thiep_Tot_Nghiep_Concept_Bien.png"
               alt="Thiệp mời tốt nghiệp"
-              width={1200}
-              height={1600}
+              width={1900}
+              height={2000}
+              sizes="(max-width: 9000px) 92vw, 630px"
               priority
               className="invitation-image"
             />
