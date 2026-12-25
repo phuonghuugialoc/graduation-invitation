@@ -19,6 +19,10 @@ const RECIPIENTS: Record<string, Recipient> = {
     name: "Quang Tuấn",
     image: "/images/quangtuan.png",
   },
+  tanvo: {
+    name: "Võ Thành Tấn",
+    image: "/images/tanvo.png",
+  },
 };
 interface SpecimenSticker {
   id: string;
