@@ -11,10 +11,17 @@ interface Recipient {
 
 const RECIPIENTS: Record<string, Recipient> = {
   kimyen: {
-    name: "Kim Yến",
+    name: "Nguyễn Thị Kim Yến",
     image: "/images/kimyen.png",
   },
-
+tunhi: {
+    name: "Hoàng Thị Tú Nhi",
+    image: "/images/tunhi.png",
+  },
+  quynhdang: {
+    name: "Đặng Diễm Quỳnh",
+    image: "/images/quynhdang.png",
+  },
   quangtuan: {
     name: "Quang Tuấn",
     image: "/images/quangtuan.png",
