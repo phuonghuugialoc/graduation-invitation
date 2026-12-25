@@ -1,9 +1,25 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import "./FlowerInvitation.css";
 
+interface Recipient {
+  name: string;
+  image: string;
+}
+
+const RECIPIENTS: Record<string, Recipient> = {
+  kimyen: {
+    name: "Kim Yến",
+    image: "/images/kimyen.png",
+  },
+
+  quangtuan: {
+    name: "Quang Tuấn",
+    image: "/images/quangtuan.png",
+  },
+};
 interface SpecimenSticker {
   id: string;
   src: string;
@@ -121,6 +137,28 @@ function CyanotypeAtmosphere() {
 
 export default function FlowerInvitation() {
   const [isOpen, setIsOpen] = useState(false);
+  const [recipient, setRecipient] = useState<Recipient | null>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+
+    if (id && RECIPIENTS[id]) {
+      setRecipient(RECIPIENTS[id]);
+    }
+  }, []);
+
+  // Không tìm thấy ID thì không hiển thị nhầm thiệp
+  if (!recipient) {
+    return (
+      <main className="cyano-page">
+        <div className="cyano-content">
+          <h1>Invitation not found</h1>
+          <p>Link thiệp không hợp lệ hoặc chưa được cung cấp.</p>
+        </div>
+      </main>
+    );
+  }
 
   const toggleInvitation = () => {
     setIsOpen((current) => !current);
@@ -183,7 +221,6 @@ export default function FlowerInvitation() {
               <br />
                2026
             </h1>
-            <span className="title-ornament">✳</span>
           </div>
 
           <div className="cyano-separator" aria-hidden="true">
@@ -232,20 +269,15 @@ export default function FlowerInvitation() {
 
         <div className="invitation-paper">
           <div className="invitation-border">
-            <span className="corner corner-tl">✳</span>
-            <span className="corner corner-tr">✳</span>
-            <span className="corner corner-bl">✳</span>
-            <span className="corner corner-br">✳</span>
-
-            <Image
-              src="/images/Thiep_Tot_Nghiep_Concept_Bien.png"
-              alt="Thiệp mời tốt nghiệp"
-              width={1900}
-              height={2000}
-              sizes="(max-width: 9000px) 92vw, 630px"
-              priority
-              className="invitation-image"
-            />
+           <Image
+            src={recipient.image}
+            alt={`Thiệp mời tốt nghiệp dành cho ${recipient.name}`}
+            width={1900}
+            height={2000}
+            sizes="92vw"
+            priority
+            className="invitation-image"
+          />
           </div>
 
           <p className="return-hint">TOUCH ANYWHERE TO RETURN</p>
