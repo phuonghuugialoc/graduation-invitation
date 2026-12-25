@@ -14,6 +14,22 @@ const RECIPIENTS: Record<string, Recipient> = {
     name: "Nguyễn Thị Kim Yến",
     image: "/images/kimyen.png",
   },
+  hagiang: {
+    name: "Phạm Hà Giang",
+    image: "/images/hagiang.png",
+  },
+  mom: {
+    name: "Nguyễn Trần Thu Thảo",
+    image: "/images/mom.png",
+  },
+  kieukieu: {
+    name: "Lê Kim Tiểu Kiều",
+    image: "/images/kieukieu.png",
+  },
+  hanna: {
+    name: "Đặng Thúy Hiền",
+    image: "/images/hanna.png",
+  },
 tunhi: {
     name: "Hoàng Thị Tú Nhi",
     image: "/images/tunhi.png",
@@ -230,7 +246,7 @@ export default function FlowerInvitation() {
             <h1>
               Graduation Day 
               <br />
-               2026
+               2027
             </h1>
           </div>
 
