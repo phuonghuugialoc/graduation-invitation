@@ -22,6 +22,11 @@ const RECIPIENTS: Record<string, Recipient> = {
     name: "Đặng Thị Ngọc Tiên",
     image: "/images/ngoctien.png",
   },
+  bao: {
+    name: "Bảo",
+    image: "/images/bao.png",
+  },
+  
   phuongthao: {
     name: "Phưn Thảo",
     image: "/images/phuongthao.png",
