@@ -14,6 +14,30 @@ const RECIPIENTS: Record<string, Recipient> = {
     name: "Nguyễn Thị Kim Yến",
     image: "/images/kimyen.png",
   },
+  bame: {
+    name: "bame",
+    image: "/images/bame.png",
+  },
+  ngoctien: {
+    name: "Đặng Thị Ngọc Tiên",
+    image: "/images/ngoctien.png",
+  },
+  phuongthao: {
+    name: "Phưn Thảo",
+    image: "/images/phuongthao.png",
+  },
+  huyentran: {
+    name: "Huyền Trân",
+    image: "/images/huyentran.png",
+  },
+  nhatanh: {
+    name: "Nhật Anh iu dấu",
+    image: "/images/nhatanh.png",
+  },
+  myhanh: {
+    name: "Ngũ Thị Mỹ Hạnh",
+    image: "/images/myhanh.png",
+  },
   hagiang: {
     name: "Phạm Hà Giang",
     image: "/images/hagiang.png",
